@@ -1,0 +1,5 @@
+est ID,Expected result,Observed result,Pass/Fail,Evidence
+T01,Use account settings to request a reset.,Use account settings to request a reset.,PASS,Screenshot T01
+T02,Contact billing support for invoice review.,Contact billing support for invoice review.,PASS,Screenshot T02
+T03,No verified answer is available.,No verified answer is available.,PASS,Screenshot T03
+T04,Please enter a valid question.,Please enter a valid question.,PASS,Screenshot T04
